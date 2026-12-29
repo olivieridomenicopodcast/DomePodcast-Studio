@@ -299,6 +299,30 @@
     "data": true,
     "invito": "Ascolta ora"
    }
+  },
+  {
+   "id": "7ikev5e",
+   "titolo": "Marketing Rubato",
+   "tipo": "cliente",
+   "stato": "pubblicato",
+   "breve": "Il podcast di Vanina Leone dove si svelano i segreti del marketing di successo raccolti dai professionisti del settore",
+   "cliente": "Vanina Leone",
+   "periodo": "Puntate 12/23",
+   "ruoli": "Montaggio, Sonorizzazione",
+   "producer": "",
+   "racconto": "",
+   "fatto": "",
+   "citazione": "",
+   "citAutore": "",
+   "link": "https://open.spotify.com/show/0HoEdNydaUGtm5bWgDSpJJ?si=bdcc3916968c46fe",
+   "slug": "marketing-rubato",
+   "cover": true,
+   "storia": {
+    "sfondo": "bianco",
+    "ruolo": true,
+    "data": true,
+    "invito": "Ascolta ora"
+   }
   }
  ]
 }
