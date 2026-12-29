@@ -340,7 +340,7 @@
    "citAutore": "",
    "link": "Spotify | https://open.spotify.com/show/2zaEmObn5INibV6L0tocOv?si=ba5ea79afcb34b4f",
    "slug": "ruggito-della-zebra",
-   "cover": false,
+   "cover": true,
    "storia": {
     "sfondo": "bianco",
     "ruolo": true,
@@ -364,7 +364,7 @@
    "citAutore": "",
    "link": "Spreaker | https://www.spreaker.com/show/caneddoti",
    "slug": "caneddoti",
-   "cover": false,
+   "cover": true,
    "storia": {
     "sfondo": "bianco",
     "ruolo": true,
@@ -388,7 +388,7 @@
    "citAutore": "",
    "link": "Spotify | https://open.spotify.com/show/7o8Ji3NEUl5HrhnAVt69hf?si=534c80318cd94682",
    "slug": "disconnessi",
-   "cover": false,
+   "cover": true,
    "storia": {
     "sfondo": "bianco",
     "ruolo": true,
